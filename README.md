@@ -136,6 +136,7 @@ Corrección para imprimir tres espacios:
     int 0x10
     mov al, ' '
     int 0x10
+```
 
 # practica 2
 analisis de la 2da practica
